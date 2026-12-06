@@ -57,4 +57,4 @@ pip install -r requirements.txt
 - [x] Tuần 9: phân khúc RFM, định nghĩa churn
 - [x] Tuần 10: mô hình dự báo và baseline
 - [x] Tuần 11–12: Dashboard Power BI, danh sách 500 khách, bộ truy vấn SQL có chú thích
-- [ ] Tuần 13: đóng gói và hoàn thiện báo cáo
+- [x] Tuần 13: đóng gói và hoàn thiện báo cáo
